@@ -136,7 +136,7 @@ repos:
     args: ["-rn", "-sn", "--rcfile=pyproject.toml", "--disable=C0302,C0325,R0801,R0912,R0913,R0914,R0915,W0511,",
       "--max-line-length=120", "--ignore=.git,__pycache__"]
 - repo: https://github.com/pre-commit/mirrors-mypy
-  rev: v2.4.1
+  rev: v2.5.0
   hooks:
   - id: mypy
     args: ["--config-file=pyproject.toml"]
